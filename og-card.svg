@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Faran Games and Apps">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111c30"/>
+      <stop offset="0.55" stop-color="#0a1120"/>
+      <stop offset="1" stop-color="#070b14"/>
+    </linearGradient>
+    <radialGradient id="warm" cx="0.12" cy="0.08" r="0.75">
+      <stop offset="0" stop-color="#f2b45f" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#f2b45f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cool" cx="0.94" cy="0.18" r="0.6">
+      <stop offset="0" stop-color="#4f8fc4" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#4f8fc4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffd08a"/>
+      <stop offset="1" stop-color="#e8784a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#warm)"/>
+  <rect width="1200" height="630" fill="url(#cool)"/>
+  <rect x="28" y="28" width="1144" height="574" rx="34" fill="none" stroke="#f2b45f" stroke-opacity="0.22" stroke-width="2"/>
+
+  <g transform="translate(72 82)">
+    <rect width="92" height="92" rx="22" fill="#17243c"/>
+    <rect x="1.5" y="1.5" width="89" height="89" rx="20.5" fill="none" stroke="#f2b45f" stroke-opacity="0.4" stroke-width="2"/>
+    <path d="M29 22h35v11H42v11h19v11H42v18H29V22z" fill="url(#gold)"/>
+    <circle cx="72" cy="72" r="6" fill="#f2b45f"/>
+  </g>
+
+  <text x="190" y="112" fill="#f2b45f" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="20" font-weight="800" letter-spacing="3.2">FARAN, LLC · CHARLOTTE, NC</text>
+  <text x="190" y="158" fill="#a7b4c8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="20" font-weight="600">Games and apps for iPhone, iPad and Android</text>
+
+  <text x="72" y="292" fill="#f6f1e6" font-family="Georgia, 'Times New Roman', serif" font-size="92" font-weight="700" letter-spacing="-2">Faran Games</text>
+  <text x="72" y="386" fill="#f6f1e6" font-family="Georgia, 'Times New Roman', serif" font-size="92" font-weight="700" letter-spacing="-2">&amp; Apps</text>
+  <text x="76" y="452" fill="#e7dfcf" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="26" font-weight="500">Eleven titles. Support and privacy in one place.</text>
+
+  <g transform="translate(76 520)">
+    <rect width="360" height="54" rx="27" fill="#f2b45f"/>
+    <text x="180" y="35" text-anchor="middle" fill="#14100a" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="20" font-weight="800">faran-io.github.io/faran-apps</text>
+  </g>
+
+  <g transform="translate(820 128)">
+    <rect width="308" height="432" rx="30" fill="#111c30" fill-opacity="0.82" stroke="#94a3b8" stroke-opacity="0.2" stroke-width="2"/>
+    <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="800">
+      <g transform="translate(30 30)">
+        <rect width="112" height="112" rx="24" fill="#d98b4a"/>
+        <text x="56" y="70" text-anchor="middle" fill="#08101c" font-size="34">A</text>
+      </g>
+      <g transform="translate(166 30)">
+        <rect width="112" height="112" rx="24" fill="#e56b6f"/>
+        <text x="56" y="70" text-anchor="middle" fill="#08101c" font-size="34">BI</text>
+      </g>
+      <g transform="translate(30 160)">
+        <rect width="112" height="112" rx="24" fill="#8f7ae6"/>
+        <text x="56" y="70" text-anchor="middle" fill="#08101c" font-size="34">GW</text>
+      </g>
+      <g transform="translate(166 160)">
+        <rect width="112" height="112" rx="24" fill="#4fb3d9"/>
+        <text x="56" y="70" text-anchor="middle" fill="#08101c" font-size="34">OD</text>
+      </g>
+      <g transform="translate(30 290)">
+        <rect width="112" height="112" rx="24" fill="#6fcf97"/>
+        <text x="56" y="70" text-anchor="middle" fill="#08101c" font-size="34">GL</text>
+      </g>
+      <g transform="translate(166 290)">
+        <rect width="112" height="112" rx="24" fill="#f0788a"/>
+        <text x="56" y="70" text-anchor="middle" fill="#08101c" font-size="34">QC</text>
+      </g>
+    </g>
+  </g>
+</svg>
