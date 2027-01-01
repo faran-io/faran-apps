@@ -2,7 +2,7 @@
 
 Support and privacy pages for Faran, LLC's games and apps, served by GitHub Pages at https://faran-io.github.io/faran-apps/.
 
-The root `index.html` is a studio hub with category filters for all 11 titles. Every title has a support page and a privacy policy. Every page carries the Faran, LLC, Charlotte, NC legal footer and the info@faran.io contact address.
+The root `index.html` is a studio hub with category filters for all 12 titles. Every title has a support page and a privacy policy. Every page carries the Faran, LLC, Charlotte, NC legal footer and the info@faran.io contact address.
 
 ## Titles
 
@@ -29,6 +29,8 @@ The root `index.html` is a studio hub with category filters for all 11 titles. E
 - `quad-clash/privacy/`: Quad Clash's privacy policy, from the game's repo. Change it there first.
 - `marble-relay/`: Marble Relay's support page (the stores' Support URL).
 - `marble-relay/privacy/`: Marble Relay's privacy policy, from `docs/marbles/PRIVACY.md` in the `freshdrops/sort-sprint` repo. Change it there first.
+- `picture-night/`: Picture Night's support page (the stores' Support URL).
+- `picture-night/privacy/`: Picture Night's privacy policy, from `docs/PRIVACY.md` in `rog:~/src/picture-night`. Change it there first.
 
 ## Site files
 

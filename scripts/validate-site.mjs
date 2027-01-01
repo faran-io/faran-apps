@@ -6,8 +6,8 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const BASE_URL = "https://faran-io.github.io/faran-apps/";
-const SITE_IGNORE = new Set([".git", "node_modules", "scripts"]);
-const ALL_IGNORE = new Set([".git", "node_modules"]);
+const SITE_IGNORE = new Set([".git", "node_modules", "scripts", ".worktrees"]);
+const ALL_IGNORE = new Set([".git", "node_modules", ".worktrees"]);
 
 const TITLES = [
   { slug: "ashmark", name: "Ashmark" },
@@ -18,6 +18,7 @@ const TITLES = [
   { slug: "letter-ride", name: "Letter Ride" },
   { slug: "marble-relay", name: "Marble Relay" },
   { slug: "overdub", name: "OVERDUB" },
+  { slug: "picture-night", name: "Picture Night" },
   { slug: "quad-clash", name: "Quad Clash" },
   { slug: "touchdown-dash", name: "Touchdown Dash" },
   { slug: "zero-bars", name: "Zero Bars" }
