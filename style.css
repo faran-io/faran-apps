@@ -384,6 +384,94 @@ h1 {
   font-weight: 700;
 }
 
+.counts-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+  margin: 1.5rem 0 0;
+  padding: 1.15rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: rgba(17, 28, 48, 0.68);
+  box-shadow: 0 12px 34px rgba(2, 6, 16, 0.24);
+}
+
+.counts-col {
+  min-width: 0;
+  padding-top: 0.95rem;
+  border-top: 1px solid var(--line);
+}
+
+.counts-col:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.counts-panel .counts-head {
+  margin: 0 0 0.6rem;
+  color: var(--gold-bright);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  line-height: 1.3;
+  text-transform: uppercase;
+}
+
+.counts-col-never .counts-head {
+  color: var(--mint-bright);
+}
+
+.counts-panel .counts-list {
+  display: grid;
+  gap: 0.4rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.counts-panel .counts-list li {
+  position: relative;
+  margin: 0;
+  padding-left: 1.1rem;
+  color: var(--cream-soft);
+  font-size: 0.94rem;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.counts-panel .counts-list li::before {
+  content: "+";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--gold);
+  font-weight: 800;
+}
+
+.counts-col-never .counts-list li::before {
+  content: "\00d7";
+  color: var(--mint);
+}
+
+@media (min-width: 640px) {
+  .counts-panel {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.15rem;
+  }
+
+  .counts-col {
+    padding-top: 0;
+    padding-left: 1.15rem;
+    border-top: 0;
+    border-left: 1px solid var(--line);
+  }
+
+  .counts-col:first-child {
+    padding-left: 0;
+    border-left: 0;
+  }
+}
+
 .card {
   margin: 0 0 1.5rem;
   padding: 1.1rem 1.25rem;
